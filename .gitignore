@@ -2,3 +2,4 @@ cli
 cli.exe
 .runner.log
 .DS_Store
+cli.old
